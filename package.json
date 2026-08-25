@@ -1,0 +1,20 @@
+{
+  "name": "cypress-e2e-suite",
+  "version": "1.0.0",
+  "description": "Cypress end-to-end tests for a tasks REST API + UI. Auth, Tasks, Collaborators, Messages, Notifications. Each test maps to a TC ID in the QA tracker.",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:auth": "cypress run --spec 'cypress/e2e/auth/*.cy.ts'",
+    "cy:run:tasks": "cypress run --spec 'cypress/e2e/tasks/*.cy.ts'",
+    "cy:run:collab": "cypress run --spec 'cypress/e2e/collab/*.cy.ts'",
+    "cy:run:messages": "cypress run --spec 'cypress/e2e/messages/*.cy.ts'",
+    "cy:run:notifications": "cypress run --spec 'cypress/e2e/notifications/*.cy.ts'",
+    "cy:run:messages:ui": "cypress run --spec 'cypress/e2e/messages/chat-ui.cy.ts'",
+    "cy:run:notifications:ui": "cypress run --spec 'cypress/e2e/notifications/notifications-ui.cy.ts'"
+  },
+  "devDependencies": {
+    "cypress": "^15.20.0",
+    "typescript": "^5.9.3"
+  }
+}
